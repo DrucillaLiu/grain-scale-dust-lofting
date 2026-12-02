@@ -1,6 +1,6 @@
-# Grain-scale electrostatic dust lofting -- code and data
+# electrostatic dust lofting -- code and data
 
-Supporting material for "Grain-scale geometry enables electrostatic dust lofting on
+Supporting material for "Micrometre-scale geometry enables electrostatic dust lofting on
 airless bodies in darkness". A directed 10 eV electron beam charges a packed bed of
 insulating grains; the model follows every beam electron through the charged bed and
 tests at each step whether the target grain can leave.
